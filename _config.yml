@@ -1,6 +1,10 @@
 # Dependencies
-markdown:         redcarpet
-highlighter:      pygments
+markdown:         kramdown
+highlighter:      rouge
+
+plugins:
+  - jekyll-paginate
+  - jekyll-gist
 
 # Permalinks
 permalink:        pretty

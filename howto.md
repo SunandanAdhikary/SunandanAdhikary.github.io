@@ -107,6 +107,74 @@ Hyde has two branches, but only one is used for active development.
 - `master` for development.  **All pull requests should be submitted against `master`.**
 - `gh-pages` for our hosted site, which includes our analytics tracking code. **Please avoid using this branch.**
 
+### Install the requirements
+
+This site is built with Jekyll. On Windows, install Ruby using [RubyInstaller for Windows](https://rubyinstaller.org/) and select the option to run the Ruby MSYS2 development toolchain setup when prompted. Reopen PowerShell after installation, then verify Ruby and RubyGems:
+
+```powershell
+ruby -v
+gem -v
+```
+
+Install Jekyll and Bundler:
+
+```powershell
+gem install jekyll bundler
+```
+
+### Compile the site
+
+Open PowerShell in the repository directory and generate the static website:
+
+```powershell
+cd F:\workspace\SunandanAdhikary.github.io
+jekyll build
+```
+
+The generated website is written to the `_site` directory. For a clean rebuild, delete `_site` before running the build again.
+
+### Serve the site locally
+
+Start Jekyll's development server:
+
+```powershell
+jekyll serve
+```
+
+Open <http://127.0.0.1:4000/> in a browser. Jekyll watches the project files and rebuilds them when you save changes. To stop the server, press `Ctrl+C` in PowerShell.
+
+You can also enable live reload where supported:
+
+```powershell
+jekyll serve --livereload
+```
+
+### Commit and publish website changes
+
+Before committing, stop the local server and verify that the build succeeds:
+
+```powershell
+jekyll build
+git status
+```
+
+Do not commit the generated `_site` directory unless the repository's publishing workflow explicitly requires it. GitHub Pages builds and publishes the Jekyll source directly.
+
+Stage and commit your source changes:
+
+```powershell
+git add .
+git commit -m "Update website"
+```
+
+Push the commit to the active development branch:
+
+```powershell
+git push origin master
+```
+
+GitHub Pages will rebuild the site after the push. The published changes will then be available at <https://sunandanadhikary.github.io/>.
+
 
 ## Author
 
