@@ -160,6 +160,8 @@ You can enable MathJax by setting `mathjax: true` on a page or globally in the `
 
 $$ e^{i\theta}=\cos(\theta)+i\sin(\theta) $$
 
+Wrap inline formulas in single dollar signs, for example `$x_{t+1}=Ax_t+Bu_t$`. The [archive page]({{ '/archive/' | relative_url }}) shows an inline state-space equation in the shared site layout; see the [archive page tutorial]({{ '/archive-guide/' | relative_url }}) for how to add a similar page.
+
 The [Euler-Lagrange](https://en.wikipedia.org/wiki/Lagrangian_mechanics) differential equation is the fundamental equation of calculus of variations.
 
 $$ \frac{\mathrm{d}}{\mathrm{d}t} \left ( \frac{\partial L}{\partial \dot{q}} \right ) = \frac{\partial L}{\partial q} $$

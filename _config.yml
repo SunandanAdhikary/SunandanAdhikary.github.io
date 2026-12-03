@@ -38,3 +38,13 @@ plugins:
  - jekyll-feed
  - jekyll-spaceship
 
+jekyll-spaceship:
+  processors:
+    - table-processor
+    - plantuml-processor
+    - mermaid-processor
+    - polyfill-processor
+    - media-processor
+    - emoji-processor
+    - element-processor
+

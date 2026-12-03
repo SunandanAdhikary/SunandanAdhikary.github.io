@@ -111,6 +111,7 @@ To use mathematical equations in your posts:
  - responsive
  - syntax highlighting
  - supports comments via [disqus](https://disqus.com/) or [isso](http://posativ.org/isso/)
+ - [Tutorial: add an archive page using the shared layout]({{ '/archive-guide/' | relative_url }})
 
 ## Based on
 
