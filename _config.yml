@@ -1,30 +1,40 @@
-# Dependencies
-markdown:         kramdown
-highlighter:      rouge
+title: "Sunandan's Home"
+author: "Sunandan Adhikary"
+description: " Here’s to the fools who dream, Crazy as they may seem. 
+               Here’s to the hearts that ache. Here’s to the mess we make!"
+permalink: /:title/
+lang: "en"
+excerpt_separator: "\n\n\n"
+date_format: "%B %d, %Y"
+
+# Layout
+
+show_excerpts: true        # show article excerpts on the home page
+show_frame: true           # adds a gray frame to the site
+show_sidebar: false        # show a sidebar instead of the usual header
+minimal: false             # use a dark header
+
+# Menu
+
+navigation:                # accepts {file, title, url, icon, sidebaricon}
+  - {file: "index.html"}
+  - {file: "blogs.html"}
+
+external:                  # shows a footer with social links - for available icons see fontawesome.com/icons
+  - {title: Mail, icon: envelope, url: "mailto:mesunandan@gmail.com"}
+  - {title: Github, icon: github, url: "https://github.com/SunandanAdhikary"}
+  - {title: Google Scholar, icon: google, url: "https://scholar.google.com/citations?hl=en&user=VsnaXGoAAAAJ"}
+  - {title: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/sunandan-adhikary"}
+  # - {title: Twitter, icon: twitter, url: "https://twitter.com/sunandan_adhikary"}
+  # - {title: Facebook, icon: facebook, url: "https://www.facebook.com/sunandan.adhikary"}
+  # - {title: Instagram, icon: instagram, url: "https://www.instagram.com/sunandan_adhikary/"}
+  - {title: Youtube, icon: youtube, url: "https://www.youtube.com/channel/UCTzpx5WoEU6FYKBzrQEkymg"}
+
+comments:
+#  disqus_shortname: ""    # see https://disqus.com/
+#  isso_domain: ""         # see https://posativ.org/isso/
 
 plugins:
-  - jekyll-paginate
-  - jekyll-gist
+ - jekyll-feed
+ - jekyll-spaceship
 
-# Permalinks
-permalink:        pretty
-# relative_permalinks: true
-
-# Setup
-title:            My Place
-tagline:          "Sunandan's Home"
-description:      'A brazen two-column <a href="http://jekyllrb.com" target="_blank">Jekyll</a> theme that pairs a prominent sidebar with uncomplicated content. Made by <a href="https://twitter.com/mdo" target="_blank">@mdo</a>.'
-url:              https://SunandanAdhikary.github.io
-baseurl:          /
-
-author:
-  name:           'Sunanan Adhikary'
-  url:            https://twitter.com/mesunandan
-
-paginate:         5
-
-# Custom vars
-version:          2.1.0
-
-github:
-  repo:           https://github.com/SunandanAdhikary

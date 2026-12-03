@@ -1,190 +1,197 @@
 ---
-layout: page
-title: How To Use Hyde Template
 ---
-# How to apply Hyde
 
-Hyde is a brazen two-column [Jekyll](http://jekyllrb.com) theme that pairs a prominent sidebar with uncomplicated content. It's based on [Poole](http://getpoole.com), the Jekyll butler.
+## Getting Started
 
-![Hyde screenshot](https://f.cloud.github.com/assets/98681/1831228/42af6c6a-7384-11e3-98fb-e0b923ee0468.png)
+### Prerequisites
 
+To work with this blog locally, ensure you have:
 
-## Contents
+- **Ruby** (2.7.0+): `ruby --version`
+- **Jekyll** (3.9.0+): `gem install jekyll bundler`
+- **Git**: Version control for managing changes
 
-- [Usage](#usage)
-- [Options](#options)
-  - [Sidebar menu](#sidebar-menu)
-  - [Sticky sidebar content](#sticky-sidebar-content)
-  - [Themes](#themes)
-  - [Reverse layout](#reverse-layout)
-- [Development](#development)
-- [Author](#author)
-- [License](#license)
+## Installation and Setup
 
+### Local Development
 
-## Usage
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/SunandanAdhikary/SunandanAdhikary.github.io.git
+   cd SunandanAdhikary.github.io
+   ```
 
-Hyde is a theme built on top of [Poole](https://github.com/poole/poole), which provides a fully furnished Jekyll setup—just download and start the Jekyll server. See [the Poole usage guidelines](https://github.com/poole/poole#usage) for how to install and use Jekyll.
+2. **Install dependencies:**
+   ```bash
+   bundle install
+   ```
 
+3. **Run the development server:**
+   ```bash
+   bundle exec jekyll serve
+   ```
+   Access the blog at `http://localhost:4000`
 
-## Options
+### Creating Blog Posts
 
-Hyde includes some customizable options, typically applied via classes on the `<body>` element.
+1. **Create a new file in `_posts/` with the naming convention:**
+   - Format: `YYYY-MM-DD-post-title.md`
+   - Example: `2026-04-05-state-space-models.md`
 
+2. **Add front matter (YAML metadata):**
+   ```yaml
+   ---
+   layout: post
+   title: "Your Blog Post Title"
+   date: 2026-04-05
+   categories: blog
+   author: "Sunandan Adhikary"
+   ---
+   ```
 
-### Sidebar menu
+3. **Write your content in Markdown:**
+   - Use `#`, `##`, `###` for headings
+   - Use `**text**` for bold, `*text*` for italic
+   - Use ` ``` ` for code blocks
+   - Use `[link text](url)` for links
 
-Create a list of nav links in the sidebar by assigning each Jekyll page the correct layout in the page's [front-matter](http://jekyllrb.com/docs/frontmatter/).
+### MathJax / LaTeX Support
 
-```
+To use mathematical equations in your posts:
+
+1. **Add to front matter:**
+   ```yaml
+   mathjax: true
+   ```
+
+2. **Use LaTeX syntax:**
+   - Inline math: `$equation$`
+   - Display math: `$$equation$$`
+   - Example: `$$E = mc^2$$`
+
+### Publishing Changes
+
+1. **Compile the website locally:**
+   ```powershell
+   bundle install
+   bundle exec jekyll build
+   ```
+
+   The generated website is written to `_site`.
+
+2. **Serve the website locally:**
+   ```powershell
+   bundle exec jekyll serve
+   ```
+
+   Open `http://127.0.0.1:4000/`. Jekyll rebuilds pages automatically when source files change. Stop the server with `Ctrl+C`.
+
+3. **Commit and push your changes:**
+   ```bash
+   git add .
+   git commit -m "Add new blog post"
+   git push origin master
+   ```
+
+2. **GitHub Pages automatically deploys** to `https://sunandanadhikary.github.io`
+
 ---
-layout: page
-title: About
----
+
+## Features
+
+ - supports dark mode on macOS Mojave
+ - optional sidebar
+ - MathJax support
+ - no external ressources
+ - included archive page
+ - supports pagination
+ - feed generation
+ - responsive
+ - syntax highlighting
+ - supports comments via [disqus](https://disqus.com/) or [isso](http://posativ.org/isso/)
+
+## Based on
+
+- [Hyde](https://github.com/poole/hyde)
+- [Minima](https://github.com/jekyll/minima)
+- [Lagrange](https://github.com/LeNPaul/Lagrange)
+- [Font Awesome](http://fontawesome.io/)
+- [KaTeX](https://katex.org/)
+- [Pygments](https://github.com/richleland/pygments-css)
+
+## Installation (jekyll-remote-theme method)
+
+You can use this theme with the `jekyll-remote-theme` plugin. Just create an empty repo, copy over the `index.html` file and add this to your `_config.yml`:
+
+```yaml
+remote_theme: niklasbuschmann/contrast@v2.11
+
+plugins:
+  - jekyll-remote-theme
 ```
 
-**Why require a specific layout?** Jekyll will return *all* pages, including the `atom.xml`, and with an alphabetical sort order. To ensure the first link is *Home*, we exclude the `index.html` page from this list by specifying the `page` layout.
+Note: to enable icons you also need to copy over the `_data` folder.
 
+## Config
 
-### Sticky sidebar content
+Your `_config.yml` could for example look like this:
 
-By default Hyde ships with a sidebar that affixes it's content to the bottom of the sidebar. You can optionally disable this by removing the `.sidebar-sticky` class from the sidebar's `.container`. Sidebar content will then normally flow from top to bottom.
+```yaml
+title: "Blog Title"
+author: "Blog Author"
+description: "My personal blog about ... something"
+permalink: /:title/
+lang: "en"
+excerpt_separator: "\n\n\n"
+date_format: "%B %d, %Y"
 
-```html
-<!-- Default sidebar -->
-<div class="sidebar">
-  <div class="container sidebar-sticky">
-    ...
-  </div>
-</div>
+# Layout
 
-<!-- Modified sidebar -->
-<div class="sidebar">
-  <div class="container">
-    ...
-  </div>
-</div>
+show_excerpts: true        # show article excerpts on the home page
+show_frame: true           # adds a gray frame to the site
+show_sidebar: false        # show a sidebar instead of the usual header
+
+# Menu
+
+navigation:                # accepts {file, title, url, icon, sidebaricon}
+  - {file: "index.html"}
+  - {file: "README.md"}
+
+external:                  # shows a footer with social links - for available icons see fontawesome.com/icons
+  - {title: Mail, icon: envelope, url: "mailto:niklasbuschmann@users.noreply.github.com"}
+  - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
+  - {title: Subscribe, icon: rss, url: "/feed.xml"}
+
+comments:
+#  disqus_shortname: ""    # see https://disqus.com/
+#  isso_domain: ""         # see https://posativ.org/isso/
+
+plugins:
+ - jekyll-feed
+
 ```
-
-
-### Themes
-
-Hyde ships with eight optional themes based on the [base16 color scheme](https://github.com/chriskempson/base16). Apply a theme to change the color scheme (mostly applies to sidebar and links).
-
-![Hyde in red](https://f.cloud.github.com/assets/98681/1831229/42b0b354-7384-11e3-8462-31b8df193fe5.png)
-
-There are eight themes available at this time.
-
-![Hyde theme classes](https://f.cloud.github.com/assets/98681/1817044/e5b0ec06-6f68-11e3-83d7-acd1942797a1.png)
-
-To use a theme, add anyone of the available theme classes to the `<body>` element in the `default.html` layout, like so:
-
-```html
-<body class="theme-base-08">
-  ...
-</body>
-```
-
-To create your own theme, look to the Themes section of [included CSS file](https://github.com/poole/hyde/blob/master/public/css/hyde.css). Copy any existing theme (they're only a few lines of CSS), rename it, and change the provided colors.
-
-### Reverse layout
-
-![Hyde with reverse layout](https://f.cloud.github.com/assets/98681/1831230/42b0d3ac-7384-11e3-8d54-2065afd03f9e.png)
-
-Hyde's page orientation can be reversed with a single class.
-
-```html
-<body class="layout-reverse">
-  ...
-</body>
-```
-
-
-## Development
-
-Hyde has two branches, but only one is used for active development.
-
-- `master` for development.  **All pull requests should be submitted against `master`.**
-- `gh-pages` for our hosted site, which includes our analytics tracking code. **Please avoid using this branch.**
-
-### Install the requirements
-
-This site is built with Jekyll. On Windows, install Ruby using [RubyInstaller for Windows](https://rubyinstaller.org/) and select the option to run the Ruby MSYS2 development toolchain setup when prompted. Reopen PowerShell after installation, then verify Ruby and RubyGems:
-
-```powershell
-ruby -v
-gem -v
-```
-
-Install Jekyll and Bundler:
-
-```powershell
-gem install jekyll bundler
-```
-
-### Compile the site
-
-Open PowerShell in the repository directory and generate the static website:
-
-```powershell
-cd F:\workspace\SunandanAdhikary.github.io
-jekyll build
-```
-
-The generated website is written to the `_site` directory. For a clean rebuild, delete `_site` before running the build again.
-
-### Serve the site locally
-
-Start Jekyll's development server:
-
-```powershell
-jekyll serve
-```
-
-Open <http://127.0.0.1:4000/> in a browser. Jekyll watches the project files and rebuilds them when you save changes. To stop the server, press `Ctrl+C` in PowerShell.
-
-You can also enable live reload where supported:
-
-```powershell
-jekyll serve --livereload
-```
-
-### Commit and publish website changes
-
-Before committing, stop the local server and verify that the build succeeds:
-
-```powershell
-jekyll build
-git status
-```
-
-Do not commit the generated `_site` directory unless the repository's publishing workflow explicitly requires it. GitHub Pages builds and publishes the Jekyll source directly.
-
-Stage and commit your source changes:
-
-```powershell
-git add .
-git commit -m "Update website"
-```
-
-Push the commit to the active development branch:
-
-```powershell
-git push origin master
-```
-
-GitHub Pages will rebuild the site after the push. The published changes will then be available at <https://sunandanadhikary.github.io/>.
-
-
-## Author
-
-**Mark Otto**
-- <https://github.com/mdo>
-- <https://twitter.com/mdo>
-
 
 ## License
 
-Open sourced under the [MIT license](LICENSE.md).
+[public domain](http://unlicense.org/)
 
-<3
+You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
+
+
+To add new posts, simply add a file in the `_posts` directory that follows the convention `YYYY-MM-DD-name-of-post.ext` and includes the necessary front matter. Take a look at the source for this post to get an idea about how it works.
+
+Jekyll also offers powerful support for code snippets:
+
+{% highlight ruby %}
+def print_hi(name)
+  puts "Hi, #{name}"
+end
+print_hi('Tom')
+#=> prints 'Hi, Tom' to STDOUT.
+{% endhighlight %}
+
+Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
+
+[jekyll-docs]: http://jekyllrb.com/docs/home
+[jekyll-gh]:   https://github.com/jekyll/jekyll
+[jekyll-talk]: https://talk.jekyllrb.com/
