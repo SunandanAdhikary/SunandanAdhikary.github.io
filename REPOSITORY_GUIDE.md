@@ -13,11 +13,13 @@ This repository contains:
 
 ```
 SunandanAdhikary.github.io/
-├── index.md                          # Homepage with profile & research
+├── index.html                        # Homepage entry point
 ├── blogs.html                         # Blog listing page
 ├── archive.html                       # Blog archive
 ├── 404.html                           # Custom 404 page
 ├── _config.yml                        # Jekyll configuration
+├── _templates/
+│   └── page-template.html             # Starter page template (not published)
 │
 ├── _layouts/                          # Page templates
 │   ├── default.html                   # Main layout with dark mode support
@@ -25,6 +27,7 @@ SunandanAdhikary.github.io/
 │   └── page.html                      # Static page template
 │
 ├── _includes/                         # Reusable components
+│   ├── index-homepage.html            # Homepage content
 │   ├── menu.html                      # Navigation menu
 │   ├── sidebar.html                   # Optional sidebar
 │   ├── home.html                      # Homepage specific markup
@@ -45,7 +48,8 @@ SunandanAdhikary.github.io/
 │
 ├── assets/                            # Static assets
 │   ├── images/                        # Profile photo, etc.
-│   ├── css/                           # Compiled CSS
+│   ├── css/                           # Shared and compiled stylesheets
+│   │   └── site.css                   # Shared homepage, blog, and page styles
 │   ├── fonts/                         # FontAwesome, other fonts
 │   ├── fontawesome/                   # FontAwesome icons
 │   ├── katex/                         # Math rendering library
@@ -145,10 +149,11 @@ git push origin main
 ## 🎨 Customization
 
 ### Colors
-Edit `_sass/index.sass` to change colors:
-- `$light` - Light mode background
-- `$dark` - Dark mode background
-- `$link-color` - Link color (peach)
+Edit the color variables in `assets/css/site.css` to change the shared homepage and blog palette. The stylesheet is loaded by the homepage and Jekyll page layout.
+
+### Creating a new page
+
+Start from `_templates/page-template.html`. The `_templates/` directory is excluded from the generated site, so the starter is not published or linked. Copy it to the repository root, update its title and permalink, and add it to `_config.yml` navigation only when you are ready to publish it.
 
 ### Dark Mode
 Automatically enabled based on system preference. Users can toggle in the header.

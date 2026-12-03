@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunandan Adhikary — Ph.D. Scholar, IIT Kharagpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}" />
+</head>
+<body>
+  <div id="top" class="site-shell">
+    {% include site-header.html %}
+
+    <!-- Main Content -->
+    <main class="flex-1 px-5 sm:px-8 py-8 space-y-8">
+      <!-- Hero / Profile Card -->
+      <section aria-label="Profile" class="rounded-xl p-5 sm:p-7 border surface-frame">
+        <div class="flex flex-col md:flex-row gap-6 sm:gap-8 items-start">
+          <!-- Left: Avatar & Socials -->
+          <div class="w-full md:w-52 flex-shrink-0 flex flex-col items-center">
+            <div class="w-40 h-44 rounded-xl overflow-hidden flex items-center justify-center shadow-sm relative avatar-frame">
+              <img src="https://sunandanadhikary.github.io/assets/images/me.jpg" alt="Sunandan Adhikary" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="w-full h-full items-center justify-center is-hidden">
+                <svg viewBox="0 0 160 176" class="w-full h-full" aria-label="Sunandan Adhikary monogram">
+                  <rect width="160" height="176" fill="none" />
+                  <circle cx="80" cy="64" r="30" fill="none" stroke="currentColor" stroke-width="2.5" opacity="0.85"  class="svg-accent"/>
+                  <path d="M36 144c4-24 22-36 44-36s40 12 44 36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity="0.85"  class="svg-accent"/>
+                  <text x="80" y="72" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor" class="svg-monogram">SA</text>
+                </svg>
+              </div>
+            </div>
+            <div class="mt-4 flex items-center justify-center gap-1.5">
+              <button type="button" id="copyPrimaryEmailBtn" title="Copy primary email" class="social-btn w-8 h-8 rounded-lg flex items-center justify-center" aria-label="Copy email">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+              </button>
+              <a href="https://github.com/SunandanAdhikary" target="_blank" rel="noopener noreferrer" title="GitHub" class="social-btn w-8 h-8 rounded-lg flex items-center justify-center" aria-label="GitHub">
+                <i data-lucide="code-2" class="w-4 h-4"></i>
+              </a>
+              <a href="https://scholar.google.com/citations?user=VsnaXGoAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" class="social-btn w-8 h-8 rounded-lg flex items-center justify-center" aria-label="Google Scholar">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+              </a>
+              <a href="https://in.linkedin.com/in/sunandan-adhikary" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="social-btn w-8 h-8 rounded-lg flex items-center justify-center" aria-label="LinkedIn">
+                <i data-lucide="linkedin" class="w-4 h-4"></i>
+              </a>
+              <a href="https://www.youtube.com/channel/UCTzpx5WoEU6FYKBzrQEkymg" target="_blank" rel="noopener noreferrer" title="YouTube" class="social-btn w-8 h-8 rounded-lg flex items-center justify-center" aria-label="YouTube">
+                <i data-lucide="youtube" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Bio & Metadata -->
+          <div class="flex-1 min-w-0">
+            <div class="mb-2">
+              <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">
+                Sunandan <span class="accent-text">Adhikary</span>
+              </h1>
+            </div>
+
+            <div class="space-y-1.5 text-sm mb-4 text-muted">
+              <div class="flex items-center gap-2">
+                <i data-lucide="award" class="w-4 h-4 flex-shrink-0 accent-text"></i>
+                <span>Ph.D. Scholar</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i data-lucide="building-2" class="w-4 h-4 flex-shrink-0 accent-text"></i>
+                <span>Department of Computer Science and Engineering, Indian Institute of Technology, Kharagpur</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <i data-lucide="at-sign" class="w-4 h-4 flex-shrink-0 accent-text"></i>
+                <button type="button" data-copy-email="mesunandan@gmail.com" class="email-copy accent-link font-medium text-left">mesunandan@gmail.com</button>
+                <span>/</span>
+                <button type="button" data-copy-email="mesunandan@kgpian.iitkgp.ac.in" class="email-copy accent-link font-medium text-left">mesunandan@kgpian.iitkgp.ac.in</button>
+              </div>
+            </div>
+
+            <p class="text-sm sm:text-[15px] text-primary">
+              <strong class="font-semibold">Bio:</strong>
+              I am a Ph.D. scholar in the Department of Computer Science and Engineering at IIT Kharagpur (supervised by <a href="https://www.iitkgp.ac.in/department/CS/faculty/cs-soumya" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Prof. Soumyajit Dey</a>), affiliated with the <a href="https://cse.iitkgp.ac.in/resgrp/hiprc/" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">High-Performance Real-time Computing (HiPRC) Lab</a> and the <a href="https://cse.iitkgp.ac.in/resgrp/fmres/public_html/" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Formal Methods Research Group</a>. I am a Prime Minister’s Research Fellow. My research explores the intersection of formal methods, control theory, and real-time scheduling to develop safe, secure, and resource-aware cyber-physical system (CPS) design strategies. I received an M.S. (by Research) degree from the department of CSE, IIT Kharagpur, in 2021 (supervised by <a href="https://www.iitkgp.ac.in/department/CS/faculty/cs-soumya" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Prof. Soumyajit Dey</a> and <a href="https://www.iitkgp.ac.in/department/CS/faculty/cs-aritrah" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Prof. Aritra Hazra</a>) and a B.Tech. in Electronics and Communication Engineering from Kalyani Government Engineering College in 2015. Before joining IIT Kharagpur, I served as a systems engineer at Tata Consultancy Services for three years. As a research engineer at IIT Kharagpur, I have also worked on several collaborative projects with organisations including Indian Railways and Bosch. [<a href="https://sunandanadhikary.github.io/assets/Sunandan_Adhikary_Resume.pdf" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Short Resume (1-Page PDF)</a> · <a href="https://sunandanadhikary.github.io/assets/Sunandan_Adhikary_CV.pdf" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Detailed CV (PDF)</a>]
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mid-Page Tab Switcher (Observed for Sticky Header Swap) -->
+      <div id="midTabSentinel">
+        <div class="flex flex-wrap items-center justify-center gap-1 sm:gap-2 border-b-2 pb-0 border-accent" role="tablist" aria-label="Profile sections">
+          <button type="button" role="tab" data-tab="research" class="tab-btn active px-4 py-2 text-sm font-medium">Research</button>
+          <button type="button" role="tab" data-tab="tools" class="tab-btn px-4 py-2 text-sm font-medium">Tools Developed</button>
+          <button type="button" role="tab" data-tab="academics" class="tab-btn px-4 py-2 text-sm font-medium">Academics</button>
+          <button type="button" role="tab" data-tab="experience" class="tab-btn px-4 py-2 text-sm font-medium">Work Experiences</button>
+        </div>
+      </div>
+
+      <!-- TAB 1: RESEARCH & RECENT PUBLICATIONS -->
+      <section id="section-research" class="tab-panel space-y-8">
+        <!-- Research Areas -->
+        <div>
+          <h2 class="text-xl font-bold mb-3">Research Areas</h2>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium accent-pill">Formal Methods</span>
+            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium accent-pill">Control Systems</span>
+            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium accent-pill">Safe Reinforcement Learning</span>
+            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium accent-pill">CPS Safety &amp; Security</span>
+          </div>
+        </div>
+
+        <!-- Grouped Research Pillars: Research Domains & Application Areas -->
+        <div class="space-y-5">
+          <h2 class="text-xl font-bold">Research Pillars</h2>
+
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-wider mb-2.5 text-muted">Research Domains</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="cpu" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Control Scheduling</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">Performance-aware dynamic and multi-rate scheduling for real-time control tasks.</p>
+              </div>
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="shield-check" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Formal Verification</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">SMT-based safety verification and reachability-based resilience quantification.</p>
+              </div>
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="lock" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Timing &amp; CAN Security</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">Attack-aware scheduling and CAN message obfuscation against timing and bus-off attacks.</p>
+              </div>
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="activity" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Attack Detection</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">Adaptive CUSUM residue analysis and RL-based parameterisation for stealthy FDI detection.</p>
+              </div>
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="layers" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Safe Control Synthesis</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">Lyapunov-barrier fallback controllers with Simplex architecture for timely recovery.</p>
+              </div>
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="bot" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Safe Reinforcement Learning</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">Real-time attack mitigation and safety assurance in learning-enabled CPS.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-wider mb-2.5 text-muted">Application Areas</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="car" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Connected Vehicles &amp; Platoons</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">V2X platoon FDI security evaluation and RSU placement optimization.</p>
+              </div>
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="zap" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Smart Grids</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">Targeted attack synthesis and adaptive voltage protection against load alterations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PhD Research Summary -->
+        <div>
+          <h2 class="text-xl font-bold mb-2">PhD Research Summary</h2>
+          <p class="text-sm sm:text-[15px] text-muted">
+            Modern safety-critical Cyber-Physical Systems (CPS), such as autonomous vehicles and industrial microgrids, require robust designs to guarantee reliable operation despite hardware limitations, runtime faults, and adversarial vulnerabilities. My doctoral research focuses on design-space exploration to quantify and enhance embedded CPS resilience through structured reachability analysis, resource-aware network and task scheduling, stealthy attack detection, secure CAN execution strategies, and Lyapunov-based fallback control architectures.
+          </p>
+        </div>
+
+        <!-- Recent Publications -->
+        <div id="publications-anchor" class="pt-2">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+            <h2 class="text-xl font-bold">Recent Publications</h2>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button type="button" data-pub-type="all" class="filter-chip active px-3 py-1 rounded-full text-xs font-medium">All</button>
+              <button type="button" data-pub-type="journal" class="filter-chip px-3 py-1 rounded-full text-xs font-medium">Journals</button>
+              <button type="button" data-pub-type="conference" class="filter-chip px-3 py-1 rounded-full text-xs font-medium">Conferences</button>
+              <button type="button" data-pub-type="preprint" class="filter-chip px-3 py-1 rounded-full text-xs font-medium">Preprints</button>
+            </div>
+          </div>
+
+          <ol id="publicationsList" class="space-y-3.5 list-none pl-0"></ol>
+
+          <div class="mt-6 text-center">
+            <a href="https://scholar.google.com/citations?user=VsnaXGoAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="accent-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-medium shadow-sm">
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+              <span>View All Publications on Google Scholar</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: TOOLS DEVELOPED -->
+      <section id="section-tools" class="tab-panel hidden space-y-6">
+        <div>
+          <h2 class="text-xl font-bold mb-2">Tools Developed</h2>
+          <p class="text-sm text-muted">Open-source verification and control-scheduling synthesis toolchains developed during my research at IIT Kharagpur.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <article class="surface-card rounded-xl p-5 flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="font-bold text-base">SaVerECS</h3>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full accent-pill">IEEE ESL 2020</span>
+              </div>
+              <p class="text-sm text-muted">
+                Safety Verification of Embedded Control Software: an SMT-based verification toolchain for closed-loop embedded control software running with non-linear plants under environmental noises and timing uncertainties (delays, jitters), developed under an MHRD-funded project led by PIs <a href="https://cse.iitkgp.ac.in/~pallab/" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Prof. Pallab Dasgupta</a>, <a href="https://www.iitkgp.ac.in/department/CS/faculty/cs-soumya" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Prof. Soumyajit Dey</a>, and <a href="https://www.iitkgp.ac.in/department/CS/faculty/cs-aritrah" target="_blank" rel="noopener noreferrer" class="accent-link font-medium">Prof. Aritra Hazra</a>.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 text-xs font-medium pt-2 border-t border-default">
+              <a href="https://github.com/SunandanAdhikary/SaverECS" target="_blank" rel="noopener noreferrer" class="accent-link inline-flex items-center gap-1">
+                <i data-lucide="code-2" class="w-3.5 h-3.5"></i>
+                <span>GitHub Repository</span>
+              </a>
+              <a href="https://saverecs.github.io/" target="_blank" rel="noopener noreferrer" class="accent-link inline-flex items-center gap-1">
+                <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+                <span>Project Page</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="surface-card rounded-xl p-5 flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="font-bold text-base">safe_weaklyHard_synth</h3>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full accent-pill">EMSOFT</span>
+              </div>
+              <p class="text-sm text-muted">
+                Control-scheduling co-design and safe weakly-hard synthesis toolchain for cyber-physical control systems (MIT License).
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 text-xs font-medium pt-2 border-t border-default">
+              <a href="https://github.com/SunandanAdhikary/safe_weaklyHard_synth" target="_blank" rel="noopener noreferrer" class="accent-link inline-flex items-center gap-1">
+                <i data-lucide="code-2" class="w-3.5 h-3.5"></i>
+                <span>GitHub Repository</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TAB 3: ACADEMICS -->
+      <section id="section-academics" class="tab-panel hidden space-y-8">
+        <div>
+          <h2 class="text-xl font-bold mb-4">Education</h2>
+          <div class="timeline-line pl-5 space-y-5 ml-2">
+            <div class="relative">
+              <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-semibold text-base">Ph.D. in Computer Science &amp; Engineering (Ongoing)</h3>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full accent-pill">2021 – Present</span>
+              </div>
+              <p class="text-sm font-medium accent-text">Indian Institute of Technology, Kharagpur</p>
+              <p class="text-sm mt-1 text-muted">Thesis: <em>Development of safe and secure control strategies for CPS</em> · Advisor: Prof. Soumyajit Dey</p>
+            </div>
+
+            <div class="relative">
+              <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-semibold text-base">M.S. (by Research) in Computer Science &amp; Engineering</h3>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full surface-pill">2018 – 2021 · CGPA 9.33/10</span>
+              </div>
+              <p class="text-sm font-medium accent-text">Indian Institute of Technology, Kharagpur</p>
+              <p class="text-sm mt-1 text-muted">Thesis: <em>Exploring Platform Aware Formal Methods for Safe and Secure Cyber-Physical Systems</em> · Advisors: Prof. Soumyajit Dey, Prof. Aritra Hazra</p>
+            </div>
+
+            <div class="relative">
+              <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-semibold text-base">B.Tech. in Electronics &amp; Communication Engineering</h3>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full surface-pill">2011 – 2015 · CGPA 8.18/10</span>
+              </div>
+              <p class="text-sm font-medium accent-text">Kalyani Government Engineering College</p>
+            </div>
+
+            <div class="relative">
+              <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-semibold text-base">Higher Secondary (90%) &amp; Secondary (87%)</h3>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded-full surface-pill">2004 – 2011</span>
+              </div>
+              <p class="text-sm font-medium accent-text">Krishnath College School</p>
+              <p class="text-sm mt-1 text-muted">Science stream (Mathematics, Physics, Chemistry)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Proficiencies -->
+        <div>
+          <h2 class="text-xl font-bold mb-3">Proficiencies</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="surface-card rounded-xl p-4">
+              <h3 class="font-semibold text-sm mb-2">Programming Languages</h3>
+              <p class="text-sm text-muted">C, Embedded C, C++, Python, Java, PHP</p>
+            </div>
+            <div class="surface-card rounded-xl p-4">
+              <h3 class="font-semibold text-sm mb-2">Verification &amp; Formal Methods</h3>
+              <p class="text-sm text-muted">Z3, dReal, CBMC, Flow*</p>
+            </div>
+            <div class="surface-card rounded-xl p-4">
+              <h3 class="font-semibold text-sm mb-2">Control, Optimization &amp; ML</h3>
+              <p class="text-sm text-muted">MATLAB, Simulink, Gurobi, Mosek, OpenAI Gym</p>
+            </div>
+            <div class="surface-card rounded-xl p-4">
+              <h3 class="font-semibold text-sm mb-2">Tools &amp; Spoken Languages</h3>
+              <p class="text-sm text-muted">Git, LaTeX, Jekyll · Bengali, English, Hindi</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievements -->
+        <div>
+          <h2 class="text-xl font-bold mb-3">Honors &amp; Achievements</h2>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm list-none pl-0">
+            <li class="surface-card rounded-lg px-3.5 py-2.5 flex items-center gap-2"><i data-lucide="award" class="w-4 h-4 accent-text flex-shrink-0"></i><span>Prime Minister’s Research Fellowship (PMRF)</span></li>
+            <li class="surface-card rounded-lg px-3.5 py-2.5 flex items-center gap-2"><i data-lucide="award" class="w-4 h-4 accent-text flex-shrink-0"></i><span>National Merit Scholarships</span></li>
+            <li class="surface-card rounded-lg px-3.5 py-2.5 flex items-center gap-2"><i data-lucide="trophy" class="w-4 h-4 accent-text flex-shrink-0"></i><span>National Talent Search Medals</span></li>
+            <li class="surface-card rounded-lg px-3.5 py-2.5 flex items-center gap-2"><i data-lucide="cpu" class="w-4 h-4 accent-text flex-shrink-0"></i><span>Robotics Competition Rankings</span></li>
+            <li class="surface-card rounded-lg px-3.5 py-2.5 flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 accent-text flex-shrink-0"></i><span>National &amp; State Level Drawing Contests</span></li>
+            <li class="surface-card rounded-lg px-3.5 py-2.5 flex items-center gap-2"><i data-lucide="help-circle" class="w-4 h-4 accent-text flex-shrink-0"></i><span>State Level Quiz Contests</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- TAB 4: WORK EXPERIENCES -->
+      <section id="section-experience" class="tab-panel hidden space-y-6">
+        <h2 class="text-xl font-bold">Research, Teaching &amp; Industry Experience</h2>
+        <div class="timeline-line pl-5 space-y-6 ml-2">
+          <div class="relative">
+            <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="font-semibold text-base">Research Engineer &amp; Teaching Assistant</h3>
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded-full accent-pill">2021 – Present</span>
+            </div>
+            <p class="text-sm font-medium accent-text">Indian Institute of Technology, Kharagpur</p>
+            <p class="text-sm mt-1.5 text-muted">Worked on collaborative industry-academic projects with Indian Railways and Bosch. Served as Teaching Assistant for 6 CSE courses:</p>
+            <div class="flex flex-wrap gap-1.5 mt-2">
+              <span class="text-xs px-2.5 py-1 rounded-md surface-card">Compilers Theory &amp; Lab</span>
+              <span class="text-xs px-2.5 py-1 rounded-md surface-card">Formal Languages &amp; Automata Theory</span>
+              <span class="text-xs px-2.5 py-1 rounded-md surface-card">Computer Organization &amp; Architecture Lab</span>
+              <span class="text-xs px-2.5 py-1 rounded-md surface-card">High-Performance Computer Architecture</span>
+              <span class="text-xs px-2.5 py-1 rounded-md surface-card">Computational Foundations of CPS</span>
+              <span class="text-xs px-2.5 py-1 rounded-md surface-card">Programming &amp; Data Structures Theory</span>
+            </div>
+          </div>
+
+          <div class="relative">
+            <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="font-semibold text-base">Research Consultant</h3>
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded-full surface-pill">Feb 2018 – 2021</span>
+            </div>
+            <p class="text-sm font-medium accent-text">Indian Institute of Technology, Kharagpur</p>
+            <p class="text-sm mt-1 text-muted">MHRD-funded project under Prof. Pallab Dasgupta, Prof. Soumyajit Dey, and Prof. Aritra Hazra. Built a toolchain for SMT-based verification of closed-loop control software with timing anomalies.</p>
+          </div>
+
+          <div class="relative">
+            <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="font-semibold text-base">System Engineer</h3>
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded-full surface-pill">Aug 2015 – Feb 2018</span>
+            </div>
+            <p class="text-sm font-medium accent-text">Tata Consultancy Services · Kolkata &amp; Chennai</p>
+            <p class="text-sm mt-1 text-muted">Analysis and development of Business Intelligence applications for British Airways and Pizza Hut International using Java.</p>
+          </div>
+
+          <div class="relative">
+            <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="font-semibold text-base">Engineering Intern</h3>
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded-full surface-pill">Jan 2013 – Aug 2014</span>
+            </div>
+            <p class="text-sm font-medium accent-text">Bharat Sanchar Nigam Limited (BSNL)</p>
+            <p class="text-sm mt-1 text-muted">Employability Enhancement Training Program in communication technologies and tools.</p>
+          </div>
+
+          <div class="relative">
+            <span class="timeline-dot w-3 h-3 rounded-full absolute -left-[27px] top-1.5"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="font-semibold text-base">Summer Trainee</h3>
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded-full surface-pill">Jul – Aug 2013</span>
+            </div>
+            <p class="text-sm font-medium accent-text">Airport Authority of India, Kolkata</p>
+            <p class="text-sm mt-1 text-muted">Hands-on experience with electronics and communication instruments in airport operations.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    {% include site-footer.html %}
+  </div>
+
+  <!-- BibTeX Modal -->
+  <div id="bibModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60">
+    <div class="w-full max-w-lg rounded-xl p-5 shadow-xl border profile-card">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="font-semibold text-base">BibTeX Citation</h3>
+        <button id="closeBibModal" type="button" class="p-1 rounded-md hover:opacity-75" aria-label="Close BibTeX modal">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <pre id="bibContent" class="p-3 rounded-lg text-xs overflow-x-auto font-mono whitespace-pre-wrap surface-card-frame"></pre>
+      <div class="mt-4 flex justify-end gap-2">
+        <button id="copyBibBtn" type="button" class="accent-btn px-4 py-1.5 rounded-lg text-xs font-medium inline-flex items-center gap-1.5">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span>Copy BibTeX</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-lg text-xs font-medium text-white shadow-lg bg-chrome"></div>
+
+  <script>
+    const RECENT_PUBLICATIONS = [
+      {
+        id: 'adhikary2026lyapunov',
+        title: 'Safe Controller Synthesis Using Lyapunov-based Barriers for Linear Hybrid Systems with Simplex Architecture',
+        authors: ['S. Adhikary', 'S. Dey'],
+        venue: 'arXiv preprint arXiv:2602.12638',
+        year: 2026,
+        type: 'preprint',
+        url: 'https://arxiv.org/abs/2602.12638',
+        bibtex: `@article{adhikary2026safe,\n  title={Safe Controller Synthesis Using Lyapunov-based Barriers for Linear Hybrid Systems with Simplex Architecture},\n  author={Adhikary, Sunandan and Dey, Soumyajit},\n  journal={arXiv preprint arXiv:2602.12638},\n  year={2026}\n}`
+      },
+      {
+        id: 'adhikary2026esoc',
+        title: 'ESOC: An Attack-Aware Schedule Optimization Strategy for CAN-Based Systems',
+        authors: ['S. Adhikary', 'I. Koley', 'S. Saha', 'S. Das', 'S. Dey'],
+        venue: 'IEEE Embedded Systems Letters, 18(5): 413–417',
+        year: 2026,
+        type: 'journal',
+        url: 'https://dblp.org/pid/270/3077',
+        bibtex: `@article{adhikary2026esoc,\n  title={ESOC: An Attack-Aware Schedule Optimization Strategy for CAN-Based Systems},\n  author={Adhikary, Sunandan and Koley, Ipsita and Saha, Shuvam and Das, Soumyadeep and Dey, Soumyajit},\n  journal={IEEE Embedded Systems Letters},\n  volume={18},\n  number={5},\n  pages={413--417},\n  year={2026}\n}`
+      },
+      {
+        id: 'bhattacharya2026adaptive',
+        title: 'Adaptive Parameterisation for Efficient Detection of False Data Injections',
+        authors: ['A. Bhattacharya', 'S. Adhikary', 'I. Koley', 'V. Loya', 'S. Dey'],
+        venue: 'ACM Transactions on Embedded Computing Systems, 25(1): 1–30',
+        year: 2026,
+        type: 'journal',
+        url: 'https://scholar.google.com/citations?user=VsnaXGoAAAAJ&hl=en',
+        bibtex: `@article{bhattacharya2026adaptive,\n  title={Adaptive Parameterisation for Efficient Detection of False Data Injections},\n  author={Bhattacharya, Akash and Adhikary, Sunandan and Koley, Ipsita and Loya, V. and Dey, Soumyajit},\n  journal={ACM Transactions on Embedded Computing Systems},\n  volume={25},\n  number={1},\n  pages={1--30},\n  year={2026}\n}`
+      },
+      {
+        id: 'sain2025maars',
+        title: 'MAARS: Multi-Rate Attack-Aware Randomized Scheduling for Securing Real-time Systems',
+        authors: ['A. Sain', 'S. Adhikary', 'I. Koley', 'S. Dey'],
+        venue: 'ACM/IEEE 16th International Conference on Cyber-Physical Systems (ICCPS)',
+        year: 2025,
+        type: 'conference',
+        url: 'https://scholar.google.com/citations?user=VsnaXGoAAAAJ&hl=en',
+        bibtex: `@inproceedings{sain2025maars,\n  title={MAARS: Multi-Rate Attack-Aware Randomized Scheduling for Securing Real-time Systems},\n  author={Sain, Arkaprava and Adhikary, Sunandan and Koley, Ipsita and Dey, Soumyajit},\n  booktitle={ACM/IEEE 16th International Conference on Cyber-Physical Systems (ICCPS)},\n  year={2025}\n}`
+      },
+      {
+        id: 'roy2025rsu',
+        title: 'RSU Placement Optimization for Securing Vehicle Platoon Against False Injection Attacks',
+        authors: ['A. Roy', 'I. Koley', 'S. Adhikary', 'A. Sarkar', 'S. Dey'],
+        venue: 'ACM Transactions on Cyber-Physical Systems, 10(2): 1–30',
+        year: 2025,
+        type: 'journal',
+        url: 'https://scholar.google.com/citations?user=VsnaXGoAAAAJ&hl=en',
+        bibtex: `@article{roy2025rsu,\n  title={RSU Placement Optimization for Securing Vehicle Platoon Against False Injection Attacks},\n  author={Roy, Anik and Koley, Ipsita and Adhikary, Sunandan and Sarkar, A. and Dey, Soumyajit},\n  journal={ACM Transactions on Cyber-Physical Systems},\n  volume={10},\n  number={2},\n  pages={1--30},\n  year={2025}\n}`
+      },
+      {
+        id: 'adhikary2024tcad',
+        title: 'Revisiting Dynamic Scheduling of Control Tasks: A Performance-Aware Fine-Grained Approach',
+        authors: ['S. Adhikary', 'I. Koley', 'S. K. Ghosh', 'S. Ghosh', 'S. Dey'],
+        venue: 'IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)',
+        year: 2024,
+        type: 'journal',
+        url: 'https://dblp.org/pid/270/3077',
+        bibtex: `@article{adhikary2024revisiting,\n  title={Revisiting Dynamic Scheduling of Control Tasks: A Performance-Aware Fine-Grained Approach},\n  author={Adhikary, Sunandan and Koley, Ipsita and Ghosh, Saurav Kumar and Ghosh, Sumana and Dey, Soumyajit},\n  journal={IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems},\n  year={2024}\n}`
+      }
+    ];
+
+    let activeTab = 'research';
+    let pubTypeFilter = 'all';
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2400);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(`${label} copied to clipboard`)).catch(() => fallbackCopy(text, label));
+      } else {
+        fallbackCopy(text, label);
+      }
+    }
+
+    function fallbackCopy(text, label) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} copied to clipboard`);
+      } catch (e) {
+        showToast('Could not copy automatically');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function applyTheme(isDark) {
+      document.documentElement.classList.toggle('dark', isDark);
+      try {
+        localStorage.setItem('sunandan_theme', isDark ? 'dark' : 'light');
+      } catch (e) {}
+      const label = document.getElementById('themeLabelDesktop');
+      if (label) label.textContent = isDark ? 'Light' : 'Dark';
+    }
+
+    function switchTab(tabName, scrollToMid) {
+      activeTab = tabName;
+      document.querySelectorAll('[data-tab]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tabName);
+      });
+      const res = document.getElementById('section-research');
+      const tools = document.getElementById('section-tools');
+      const aca = document.getElementById('section-academics');
+      const exp = document.getElementById('section-experience');
+      res.classList.toggle('hidden', tabName !== 'research');
+      tools.classList.toggle('hidden', tabName !== 'tools');
+      aca.classList.toggle('hidden', tabName !== 'academics');
+      exp.classList.toggle('hidden', tabName !== 'experience');
+      if (scrollToMid) {
+        document.getElementById('midTabSentinel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function renderPublications() {
+      const list = document.getElementById('publicationsList');
+      const filtered = RECENT_PUBLICATIONS.filter(pub => pubTypeFilter === 'all' || pub.type === pubTypeFilter);
+      list.innerHTML = '';
+
+      if (filtered.length === 0) {
+        const empty = document.createElement('li');
+        empty.className = 'surface-card rounded-xl p-5 text-sm text-center';
+        empty.style.color = 'var(--muted)';
+        empty.textContent = 'No recent publications in this category.';
+        list.appendChild(empty);
+        return;
+      }
+
+      filtered.forEach((pub, idx) => {
+        const li = document.createElement('li');
+        li.className = 'surface-card rounded-xl p-4 flex flex-col gap-1.5';
+
+        const authorsHtml = pub.authors.map(a =>
+          a === 'S. Adhikary' ? `<span class="author-pill">S. Adhikary</span>` : `<span class="italic">${a}</span>`
+        ).join(', ');
+
+        li.innerHTML = `
+          <div class="flex items-start justify-between gap-3">
+            <a href="${pub.url}" target="_blank" rel="noopener noreferrer" class="accent-link font-semibold text-sm sm:text-[15px] leading-snug">
+              ${idx + 1}. ${pub.title}
+            </a>
+            <button type="button" data-bib-id="${pub.id}" class="bib-open-btn flex-shrink-0 px-2.5 py-1 rounded-md text-xs font-medium border hover:opacity-85 bib-button">
+              BibTeX
+            </button>
+          </div>
+          <div class="text-xs sm:text-sm text-muted">${authorsHtml}</div>
+          <div class="text-xs font-semibold text-primary">${pub.venue} · ${pub.year}</div>
+        `;
+        list.appendChild(li);
+      });
+
+      list.querySelectorAll('.bib-open-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pub = RECENT_PUBLICATIONS.find(p => p.id === btn.dataset.bibId);
+          if (pub) {
+            document.getElementById('bibContent').textContent = pub.bibtex;
+            document.getElementById('bibModal').classList.remove('hidden');
+          }
+        });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) window.lucide.createIcons();
+
+      let savedTheme = 'light';
+      try {
+        savedTheme = localStorage.getItem('sunandan_theme') || 'light';
+      } catch (e) {}
+      applyTheme(savedTheme === 'dark');
+
+      const toggleTheme = () => {
+        const isDark = !document.documentElement.classList.contains('dark');
+        applyTheme(isDark);
+      };
+      document.getElementById('themeToggleDesktop').addEventListener('click', toggleTheme);
+      document.getElementById('themeToggleMobile').addEventListener('click', toggleTheme);
+
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const headerTabs = document.getElementById('headerTabs');
+      const midSentinel = document.getElementById('midTabSentinel');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            const scrolledPast = !entry.isIntersecting && entry.boundingClientRect.top < 56;
+            headerTabs.classList.toggle('md:flex', scrolledPast);
+            headerTabs.classList.toggle('md:hidden', !scrolledPast);
+            mobileMenuBtn.classList.toggle('hidden', !scrolledPast);
+            if (!scrolledPast) {
+              mobileMenu.classList.add('hidden');
+              mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            }
+          });
+        }, { rootMargin: '-56px 0px 0px 0px', threshold: 0 });
+        observer.observe(midSentinel);
+      }
+
+      document.querySelectorAll('[data-tab]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const fromHeader = btn.classList.contains('header-tab-btn');
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          switchTab(btn.dataset.tab, fromHeader);
+        });
+      });
+
+      document.querySelectorAll('[data-pub-type]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          pubTypeFilter = btn.dataset.pubType;
+          document.querySelectorAll('[data-pub-type]').forEach(b => b.classList.toggle('active', b === btn));
+          renderPublications();
+        });
+      });
+
+      document.getElementById('copyPrimaryEmailBtn').addEventListener('click', () => {
+        copyText('mesunandan@gmail.com', 'Email');
+      });
+
+      document.querySelectorAll('.email-copy').forEach(btn => {
+        btn.addEventListener('click', () => copyText(btn.dataset.copyEmail, 'Email'));
+      });
+
+      document.getElementById('closeBibModal').addEventListener('click', () => {
+        document.getElementById('bibModal').classList.add('hidden');
+      });
+      document.getElementById('bibModal').addEventListener('click', (e) => {
+        if (e.target.id === 'bibModal') {
+          document.getElementById('bibModal').classList.add('hidden');
+        }
+      });
+      document.getElementById('copyBibBtn').addEventListener('click', () => {
+        copyText(document.getElementById('bibContent').textContent, 'BibTeX');
+      });
+
+      renderPublications();
+
+      document.querySelectorAll('a[href^="http"]').forEach(link => {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
+      });
+    });
+  </script>
+</body>
+</html>

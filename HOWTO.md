@@ -1,4 +1,6 @@
 ---
+layout: default
+title: How To
 ---
 
 ## Getting Started
