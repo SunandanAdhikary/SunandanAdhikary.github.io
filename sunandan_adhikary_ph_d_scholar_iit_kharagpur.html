@@ -304,10 +304,10 @@ layout: null
         <div>
           <h2 class="text-xl font-bold mb-3">Research Areas</h2>
           <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">Formal Methods</span>
-            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">Control Systems</span>
-            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">Safe Reinforcement Learning</span>
-            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">CPS Safety &amp; Security</span>
+            <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:formal_verification" target="_blank" rel="noopener noreferrer" class="research-area-link px-3 py-1 rounded-full text-xs sm:text-sm font-medium accent-pill">Formal Methods</a>
+            <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:control_theory" target="_blank" rel="noopener noreferrer" class="research-area-link px-3 py-1 rounded-full text-xs sm:text-sm font-medium accent-pill">Control Systems</a>
+            <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:safe_reinforcement_learning" target="_blank" rel="noopener noreferrer" class="research-area-link px-3 py-1 rounded-full text-xs sm:text-sm font-medium accent-pill">Safe Reinforcement Learning</a>
+            <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:cps_security" target="_blank" rel="noopener noreferrer" class="research-area-link px-3 py-1 rounded-full text-xs sm:text-sm font-medium accent-pill">CPS Safety &amp; Security</a>
           </div>
         </div>
 
@@ -315,7 +315,7 @@ layout: null
         <div class="space-y-5">
           <h2 class="text-xl font-bold">Research Pillars</h2>
 
-          <div>
+          <div class="hidden">
             <h3 class="text-xs font-semibold uppercase tracking-wider mb-2.5" style="color: var(--muted);">Research Domains</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
               <div class="surface-card rounded-xl p-3.5">
@@ -375,6 +375,13 @@ layout: null
               </div>
               <div class="surface-card rounded-xl p-3.5">
                 <div class="flex items-center gap-2 mb-1">
+                  <i data-lucide="car" class="w-4 h-4 accent-text"></i>
+                  <h4 class="font-semibold text-sm">Automotive Systems</h4>
+                </div>
+                <p class="text-xs sm:text-sm" style="color: var(--muted);">Safety verification and resilient control for automotive cyber-physical systems.</p>
+              </div>
+              <div class="surface-card rounded-xl p-3.5">
+                <div class="flex items-center gap-2 mb-1">
                   <i data-lucide="zap" class="w-4 h-4 accent-text"></i>
                   <h4 class="font-semibold text-sm">Smart Grids</h4>
                 </div>
@@ -390,6 +397,12 @@ layout: null
           <p class="text-sm sm:text-[15px]" style="color: var(--muted);">
             Modern safety-critical Cyber-Physical Systems (CPS), such as autonomous vehicles and industrial microgrids, require robust designs to guarantee reliable operation despite hardware limitations, runtime faults, and adversarial vulnerabilities. My doctoral research focuses on design-space exploration to quantify and enhance embedded CPS resilience through structured reachability analysis, resource-aware network and task scheduling, stealthy attack detection, secure CAN execution strategies, and Lyapunov-based fallback control architectures.
           </p>
+        </div>
+
+        <div>
+          <h2 class="text-xl font-bold mb-2">Peer Review &amp; Artifact Evaluation Service</h2>
+          <p class="text-sm" style="color: var(--muted);"><strong>Reviewer &amp; Sub-Reviewer (Aug 2018–Present):</strong> IEEE Real-Time Systems Symposium (RTSS), International Conference on Embedded Software (EMSOFT), ACM/IEEE Design Automation Conference (DAC), Indian Control Conference (ICC), ACM Transactions on Autonomous and Adaptive Systems (TAAS), ACM Transactions on Cyber-Physical Systems (TCPS), and IEEE Embedded Systems Letters.</p>
+          <p class="text-sm mt-2" style="color: var(--muted);"><strong>Artifact Evaluation Committees:</strong> EMSOFT, RTSS, and Hybrid Systems: Computation and Control (HSCC).</p>
         </div>
 
         <!-- Recent Publications -->

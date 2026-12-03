@@ -67,6 +67,23 @@
       color: var(--accent);
     }
 
+    .chrome-bar a.header-link:hover,
+    .chrome-bar a.header-link:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .accent-pill {
+      background-color: var(--accent-soft);
+      color: var(--accent-soft-text);
+    }
+
+    .research-area-link:hover,
+    .research-area-link:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     .bg-accent {
       background-color: var(--accent);
     }

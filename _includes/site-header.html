@@ -1,6 +1,6 @@
 <header class="chrome-bar sticky top-0 z-40 border-b border-white/10">
   <div class="px-5 sm:px-8 h-14 flex items-center justify-between gap-4">
-    <a href="{{ '/' | relative_url }}#top" class="font-semibold text-base tracking-tight flex items-center gap-2 text-white hover:opacity-90 flex-shrink-0">
+    <a href="{{ '/' | relative_url }}#top" class="header-link font-semibold text-base tracking-tight flex items-center gap-2 text-white hover:opacity-90 flex-shrink-0">
       <span class="w-2.5 h-2.5 rounded-full inline-block bg-accent"></span>
       <span>Sunandan’s <span class="accent-text">Home</span></span>
     </a>
@@ -13,7 +13,7 @@
     </nav>
 
     <div class="hidden md:flex items-center gap-5 text-sm font-medium flex-shrink-0">
-      <a href="{{ '/blogs/' | relative_url }}" target="_blank" rel="noopener noreferrer" class="accent-text hover:underline underline-offset-4">Blogs</a>
+      <a href="{{ '/blogs/' | relative_url }}" target="_blank" rel="noopener noreferrer" class="header-link accent-text">Blogs</a>
       <button id="themeToggleDesktop" type="button" aria-label="Toggle color mode" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-white/20 text-xs font-medium text-white hover:bg-white/10 transition-colors">
         <i data-lucide="moon" class="w-3.5 h-3.5"></i>
         <span id="themeLabelDesktop">Mode</span>
@@ -21,7 +21,7 @@
     </div>
 
     <div class="flex md:hidden items-center gap-2">
-      <a href="{{ '/blogs/' | relative_url }}" target="_blank" rel="noopener noreferrer" class="text-xs font-medium accent-text px-2 py-1">Blogs</a>
+      <a href="{{ '/blogs/' | relative_url }}" target="_blank" rel="noopener noreferrer" class="header-link text-xs font-medium accent-text px-2 py-1">Blogs</a>
       <button id="themeToggleMobile" type="button" aria-label="Toggle color mode" class="p-2 rounded-md border border-white/20 text-white hover:bg-white/10">
         <i data-lucide="moon" class="w-4 h-4"></i>
       </button>
